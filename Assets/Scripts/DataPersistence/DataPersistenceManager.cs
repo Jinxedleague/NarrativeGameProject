@@ -42,6 +42,8 @@ public class DataPersistenceManager : MonoBehaviour
 
     public void SaveGame()
     {
+        //TODO: Pass the data to other scripts so they can update it
 
+        //TODO: Save the data to a file using the data handler
     }
 }
